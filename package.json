@@ -1,0 +1,22 @@
+{
+  "name": "mysql-singleton-demo",
+  "version": "1.0.0",
+  "description": "Simple API showing MySQL connection with and without Singleton pattern",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/server.js",
+    "start:singleton": "set DB_MODE=singleton&& npm run build && node dist/server.js",
+    "start:non-singleton": "set DB_MODE=non-singleton&& npm run build && node dist/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "mysql2": "^3.14.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.1",
+    "@types/node": "^22.15.21",
+    "typescript": "^5.8.3"
+  }
+}
